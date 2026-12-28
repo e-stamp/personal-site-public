@@ -49,6 +49,14 @@ const work_experience = [
             "title": "Software Developer (Co-op)",
             "company": "Lockheed Martin",
             "location": "Dartmouth, NS",
+            "date": "September 2026 - December 2026",
+            "description": "Contributed to the codebase for an ongoing software project, Investigated observed bugs and issues to ensure validity and identify a solution",
+            "relevant": true 
+        },
+        {
+            "title": "Software Developer (Co-op)",
+            "company": "Lockheed Martin",
+            "location": "Dartmouth, NS",
             "date": "January 2026 - April 2026",
             "description": "Designed software models for code both yet to be implemented and already written and wrote program code to add features and fix issues according to agile stories as part of a larger, ongoing software project",
             "relevant": true 
