@@ -88,6 +88,16 @@ const work_experience = [
     ]
 const projects = [
         {
+        "name": "WWN item pricing calculator",
+        "date": "December 2026 - December 2026",
+        "type": "personal",
+        "hidden": false,
+        "summary": "Created a calculator to quickly work out the pricing of crafted items in a custom system.",
+        "notes": ["Can calculate the prices for all types of crafting and raw resources",
+                "Takes into account each characters differing modifiers to calculate price",
+                "Created an easy to navigate menu for selecting the proper calculation"]
+    },
+        {
         "name": "Personal Website",
         "date": "July 2025 - Current",
         "type": "personal",
