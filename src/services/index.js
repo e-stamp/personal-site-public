@@ -3,7 +3,7 @@ const info = [
             "first_name": "Eva",
             "last_name": "Stamp",
             "pronouns": "She/Her",
-            "email": "oastamp08@gmail.com",
+            "email": "eastamp08@gmail.com",
             "school_email": "estamp@dal.ca",
             "github": "https://github.com/e-stamp",
             "linkedin": "https://www.linkedin.com/in/eva-stamp-87617232a"
@@ -42,7 +42,7 @@ const education = [{
         "date": "September 2022 - Present",
         "grad": "2027",
         "example_courses": ["Experimental Robotics", "Web Design and Development", "Theory of Computer Science", "Practical Data Science", "Software_Development"],
-        "next_available_for_coop": "Fall, September 2026"
+        "next_available_for_coop": "N/A"
     }]
 const work_experience = [
         {
